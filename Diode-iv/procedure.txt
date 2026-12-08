@@ -1,1 +1,11 @@
 .
+1. Check & Save Schematic: Wire the source (V2 with vdc = v), resistor (R0), diode (D0), 0 V current-sense source (V1), and gnd, then press Shift + X to verify 0 errors.
+2. Launch ADE: Go to Launch - ADE L (or ADE Explorer).
+3. Add Design Variable: Go to Variables - Copy From Cellview, select v, enter 0 as the value, and click Change.
+4. Set Up DC Sweep: Go to Analyses - Choose, select dc, choose Design Variable (v), set Start-Stop (e.g., -5 to 5 V), Sweep Type to Linear, Step Size to 0.01, and click OK.
+5. Select Outputs to Plot: Go to Outputs - To Be Plotted - Select On Design:
+Click the red pin (terminal) of D0 (or V1) to plot diode current (I_D).
+Click the net1 wire (between R0 and D0) to plot diode voltage (V_D).
+Press Esc when done.
+6. Run Simulation: Click the green Netlist and Run button to open the ViVA waveform window.
+7. Plot I_D vs. V_D in ViVA: Right-click the X-axis (v), select Plot vs..., choose /net1, and delete the extra /net1 trace from the legend so only the exponential diode I-V curve remains.  
