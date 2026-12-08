@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      cvd
+HostName                       vlsid51.vishnu.edu.in
+ProcessIdentifier              8978
+ProcessCreationTime_UTC        1796700943
+ProcessCreationTime_Readable   Tue Dec  8 09:05:43 2026 IST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/cvd/Prakash/Diode#2div/schematic/sch.oa.cdslck
+TimeEditLocked                 Tue Dec  8 09:07:37 2026 IST
